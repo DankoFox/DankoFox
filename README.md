@@ -4,13 +4,13 @@
 
 #### 🧠 Professional Homo sapien | 🗣 Full-Time Yapper | Not that guy
 
-Senior soul trapped at [Horrors, Cramming & Midterms University of Torment (HCMUT)](https://oisp.hcmut.edu.vn/en/)<br>
+Fresh soul just graduated from [Horrors, Cramming & Midterms University of Torment (HCMUT)](https://oisp.hcmut.edu.vn/en/)<br>
 🎓 Major: Backe̶n̶d̶ Pain Engineering • Minor: Sleep Deprivation  
 
-- ⚙️ I code daily in: `.java`, `.css`, `.lua`, `.cpp`, `.lmao`
-- 💻 I use 🌌 [EndeavourOS](https://endeavouros.com/) (Arch btw) and [Hyprland](https://hyprland.org/) (unstable, like my sleep schedule)
-- ✨ `Interests` : Database 📊, Network 🕸, Server 🖥 and good looking boys
-- 🎸 `Hobbies` : Guitar, Japanese, ̶C̶o̶d̶e̶ & Rhythm Games
+- ⚙️ I code daily in: `.java`, `.go` learning `.rs`
+- 💻 I use 🌌 [EndeavourOS](https://endeavouros.com/) (Arch btw) and [niri](https://niri-wm.github.io/niri/index.html)
+- ✨ `Interests` : Database 📊, Network 🕸, Server 🖥
+- 🎸 `Hobbies` : Guitar, Computer Network + Self-hosting, Japanese, ̶C̶o̶d̶e̶ & Rhythm Games
   
 <h2 align="left">Languages and Frameworks</h2>
 
